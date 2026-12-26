@@ -1,0 +1,15 @@
+{
+  "schema": "runteams.sdk-contract-input/1",
+  "profile": "runtime",
+  "source": "contracts/creator-system/v1/methods.json",
+  "sha256": "44b3eec53ddf1008ce1782895756ad7cb20f0d6058906b1f9d2db9813f55599e",
+  "methods": [
+    "system.negotiate",
+    "data.query",
+    "data.mutate",
+    "connection.http",
+    "application.status",
+    "application.call"
+  ],
+  "generator_sha256": "4792643fdc3b7a95858f50b8ce49db492f254cbf419b43bbf14c117306535638"
+}
